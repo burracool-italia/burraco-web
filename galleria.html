@@ -1,0 +1,3 @@
+<body style="margin:8px;background:#ccc;display:flex;flex-wrap:wrap;gap:10px"><script>
+const q=new URLSearchParams(location.search).get('v');
+q.split(';').forEach(x=>{const [s,...r]=x.split(',');const f=document.createElement('iframe');f.src='/index.html?s='+s+(r.length?'&'+r.join('&'):'');f.width=375;f.height=740;f.style.border=0;document.body.append(f)})</script>
